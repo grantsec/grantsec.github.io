@@ -14,6 +14,8 @@ The picture is the [network topology](topology.html). The host list is the [netw
 
 Two workstations join the domain. `project-x-win-client` is the Windows desktop I use when I want to click around like a normal employee. `project-x-linux-client` is the Ubuntu desktop.
 
+![Ubuntu installer](ubuntu-install.png)
+
 ## Why I set it up this way
 
 The domain controller handles logins. Day-to-day work happens on the workstations. Splitting those jobs made the lab easier to talk about later, because I could point at a machine and say what it was for.
