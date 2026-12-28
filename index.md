@@ -4,9 +4,9 @@ title: My Cybersecurity Homelab
 
 Write-ups from my cybersecurity homelab, a fully functional corporate and production based network.
 
-Below are a few of the write-ups.
+Below are a few of the write-ups from this build out.
 
-- Network topology, added in a later checkpoint.
-- Networking table, added in a later checkpoint.
+- Network topology
+- Networking table
 - Setup Security Environment.
 - End-to-End Cyber Attack.
